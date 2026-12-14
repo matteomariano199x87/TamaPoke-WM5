@@ -1,0 +1,47 @@
+# Build outputs (Visual Studio 2008 / Windows Mobile 5.0 SDK)
+[Rr]elease/
+[Dd]ebug/
+[Rr]elWithDebInfo/
+[Mm]inSizeRel/
+
+# Visual Studio user files
+*.ncb
+*.suo
+*.user
+*.aps
+*.pch
+*.vspscc
+*.vssscc
+*_i.c
+*_p.c
+*.ilk
+*.meta
+*.obj
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.log
+*.cache
+*.ncb
+*.opensdf
+*.sdf
+*.ipch
+
+# Build logs
+BuildLog.htm
+*.log
+
+# Resource compiler
+*.res
+
+# IntelliSense
+.ipch/
+
+# Windows Mobile emulator deploy
+*.emulatorconfig

@@ -1,0 +1,52 @@
+// Testi dell'interfaccia (italiano / inglese). Solo ASCII + escape ottali
+// Latin-1 (es. \340 = a accentata) per non dipendere dalla codifica del sorgente.
+#ifndef TP_STRINGS_H
+#define TP_STRINGS_H
+
+enum Lang { LANG_IT = 0, LANG_EN, LANG_COUNT };
+
+enum StrId {
+  S_BAR_FOOD, S_BAR_JOY, S_BAR_ENE, S_BAR_HYG,
+  S_BTN_FEED, S_BTN_PLAY, S_BTN_LIGHT, S_BTN_BATH, S_BTN_MENU,
+  // messaggi di stato
+  S_ST_EVOLVING, S_ST_EATING, S_ST_LIKES, S_ST_HUNGRY, S_ST_BATH, S_ST_TIRED,
+  S_ST_SAD, S_ST_CHUBBY, S_ST_SHINY, S_ST_HAPPY, S_ST_SLEEP,
+  // uovo
+  S_EGG, S_EGG_TAP, S_EGG_RARE, S_EGG_LEGEND, S_EGG_CRACK,
+  S_CHOOSE_STARTER,
+  // cerimonie e dialoghi
+  S_CER_FAREWELL, S_CER_RUNAWAY, S_CER_RELEASE,
+  S_EVO_BTN, S_FAR_BTN, S_RUN_BTN,
+  S_Q_EVOLVE, S_Q_EVOLVE_YES, S_Q_EVOLVE_NO,
+  S_Q_FAREWELL, S_Q_FAREWELL_YES, S_Q_FAREWELL_NO,
+  S_Q_RELEASE, S_YES, S_NO,
+  // menu
+  S_MENU_TITLE, S_MENU_CARD, S_MENU_DEX, S_MENU_RENAME, S_MENU_LANG,
+  S_MENU_SND_ON, S_MENU_SND_OFF, S_MENU_AWAKE_ON, S_MENU_AWAKE_OFF,
+  S_MENU_EXIT, S_BACK, S_MENU_ABOUT, S_MENU_TRADE,
+  // scheda
+  S_CARD_PROFILE, S_CARD_BATTLE, S_CARD_MEDALS, S_CARD_PROGRESS,
+  S_LEVEL, S_AGE, S_BOND, S_STREAK, S_FAV_BERRY, S_BERRY_UNK,
+  S_BERRY_RED, S_BERRY_BLUE, S_BERRY_GREEN, S_SHINY, S_RENAME,
+  S_ATK, S_DEF, S_SPE, S_WGT, S_TRAIN,
+  S_NEXT_LVL, S_EVO_STATUS_FINAL, S_EVO_STATUS_READY, S_EVO_STATUS_WAIT,
+  S_MISTAKES, S_DEX_COUNT,
+  // minigiochi
+  S_GAME_TITLE, S_GAME_SCORE, S_GAME_OVER, S_GAME_REC, S_GAME_NEWREC,
+  S_SACK_TITLE, S_SACK_HITS, S_SACK_GAIN, S_SACK_START,
+  S_BATH_MSG,
+  // pokedex
+  S_DEX_TITLE, S_DEX_PAGE, S_DEX_UNKNOWN, S_DEX_SHINY_TOGGLE,
+  // tastiera
+  S_KB_NAME,
+  // varie
+  S_NO_SPRITES, S_DAYS_FMT,
+  STR_COUNT
+};
+
+extern int gLang;
+const char *T(int id);
+const char *medalName(int i);
+const char *medalDesc(int i);
+
+#endif
